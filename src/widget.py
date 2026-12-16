@@ -11,10 +11,6 @@ def mask_account_card(info: str) -> str:
 
 
 
-
-
-
-
 # Пример использования
 if __name__ == "__main__":
     print(get_mask_card_number("Visa Platinum 7000792289606361"))
