@@ -1,12 +1,11 @@
+from src.masks import get_mask_card_number, get_mask_account
+
+
 def mask_account_card(info: str) -> str:
-    """принимает номер карты или счета"""
-
-    """возвращает замаскированный номер карты или счета"""
+    """возвращает замаскированный номер карты или номер счета"""
 
 
-    parts = info.rsplit(" ", 1)
-    name, number = parts[0], parts[1]
-    if name.startswith("счет") or name.startswith("счёт"):
+
 
 
 
