@@ -7,10 +7,21 @@
 ## Установка:
 
 1. Клонируйте репозиторий:
-```
-git clone https://
-```
+git clone https://https://github.com/DMGavrishov/joint_project.git
+
+2. Установите зависимости:
+pip install -r requirements.txt
+
+## Использование:
+
+1. Запустите программу:
+python main.py
+
+2. Следуйте инструкции
+
 ## Документация:
+
+Дополнительную информацию о структуре проекта и API можно найти в [документации](docs/README.md).
 
 ## Лицензия:
 
