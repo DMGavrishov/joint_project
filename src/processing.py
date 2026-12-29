@@ -2,8 +2,7 @@ from typing import Any
 
 
 def filter_by_state(transactions: list[dict[str, Any]], state: str = "EXECUTED") -> list[dict[str, Any]]:
-    """
-        Фильтрует список словарей по значению ключа 'state'.
+    """Фильтрует список словарей по значению ключа 'state'.
 
     принимает:
         transactions: список словарей с данными о транзакциях.
@@ -11,8 +10,7 @@ def filter_by_state(transactions: list[dict[str, Any]], state: str = "EXECUTED")
         По умолчанию 'EXECUTED'.
 
     возвращает:
-            Новый список словарей, у которых ключ 'state' соответствует указанному значению.
-    """
+            Новый список словарей, у которых ключ 'state' соответствует указанному значению."""
     return [transaction for transaction in transactions if transaction.get("state") == state]
 
 
@@ -32,13 +30,11 @@ transactions = [
 
 
 def sort_by_date(data: list[dict[str, Any]], descending: bool = True) -> list[dict[str, Any]]:
-    """
-    Принимает список словарей и сортирует его по полю 'date'.
+    """Принимает список словарей и сортирует его по полю 'date'.
 
     data - список словарей
     descending - порядок сортировки (по умолчанию — убывание)
-    возврат - новый отсортированный список
-    """
+    возврат - новый отсортированный список"""
     return sorted(data, key=lambda item: item["date"], reverse=descending)
 
 
